@@ -1,6 +1,11 @@
 Welcome to the CT-HYB wiki!
-# TO DO
-* Prevent underflow and overflow in computing trace at very low temperatures 
+# TO DO by first release in summer 2016
+* Prevent underflow and overflow in computing trace at very low temperatures
+* Check if the dynamics is well thermalized
+* Some technical issues: uninline some utility functions
+
+# Further development
 * Multi-operator updates
+* Krylov algorithm
 * Warm sampling
 * Two-particle Green's function
