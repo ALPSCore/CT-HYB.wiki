@@ -2,7 +2,7 @@ Welcome to the CT-HYB wiki!
 # TO DO by first release in summer 2016
 * Prevent underflow and overflow in computing trace at very low temperatures
 * Check if the dynamics is well thermalized
-* Some technical issues: uninline some utility functions
+* Some technical issues: uninline some utility functions, use google test installation in core library
 
 # Further development
 * Multi-operator updates
