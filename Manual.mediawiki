@@ -3,8 +3,13 @@
 ## Running the code
 ## Control parameters
 
-=== DMRG-specific parameters ===
+=== Mandatory parameters ===
+'''timelimit'''<br/>
+The time (in seconds) which the program should run before exiting.
 
-'''NUMBER_EIGENVALUES'''<br/>
-Number of eigenstates and energies to calculate. Default is 1, should be set to 2 to calculate gaps.
+'''BETA'''<br/>
+Inverse temperature
 
+'''F_INPUT_FILE'''<br/>
+Text file containing F(\tau).
+<math>H = \sum_{i=1}^{L-1} \frac{1}{2} (S^+_i S^-_{i+1} + S^-_i S^+_{i+1}) + S^z_i S^z_{i+1}</math> .
