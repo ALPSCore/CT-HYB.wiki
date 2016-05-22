@@ -13,3 +13,9 @@ Inverse temperature
 '''F_INPUT_FILE'''<br/>
 Text file containing F(\tau).
 <math>H = \sum_{i=1}^{L-1} \frac{1}{2} (S^+_i S^-_{i+1} + S^-_i S^+_{i+1}) + S^z_i S^z_{i+1}</math> .
+$$
+\begin{eqnarray*}
+4a &=& ((a+a)+a)+a \\
+   &=& (a+a)+(a+a)
+\end{eqnarray*}
+$$
