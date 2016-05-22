@@ -1,4 +1,5 @@
 # CT-HYB manual
 
-## Input parameters
+## Running the code
+## Control parameters
 
