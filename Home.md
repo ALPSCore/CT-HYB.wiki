@@ -1,5 +1,5 @@
 # Welcome to the ALPS CT-HYB wiki!
-## Features
+= Features =
 This is a C++ implementation of the hybridization-expansion algorithm.
 * General instantaneous two-body interactions using the matrix representation
 * Off-diagonal hybridization function
