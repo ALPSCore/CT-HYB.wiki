@@ -1,8 +1,5 @@
 # CT-HYB manual
 
-## Running the code
-## Control parameters
-
 === Mandatory parameters ===
 '''timelimit'''<br/>
 The time (in seconds) which the program should run before exiting.
@@ -111,4 +108,4 @@ From the second line, each line must contain five columns.
   4th column: the flavor index k,
   5th column: the flavor index l
 
-=== More advanced parameters for specialists ===
+=== More advanced parameters for experts ===
