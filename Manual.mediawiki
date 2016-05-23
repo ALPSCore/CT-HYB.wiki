@@ -76,7 +76,7 @@ The algorithm used for evaluating the trace for the local Hilbert space.
 The default is "complex-matrix", which is the complex-number version of the matrix algorithm.
 If all of the hopping matrix, the Coulomb tensor, the hybridization function are real,
 you can using "real-matrix", which is the real-number version of the matrix algorithm.
-This implementation assumes real numbers in internal operators,
+This implementation assumes real numbers in internal floating-point operations,
 but the formats of input and output files are the same as those of the complex version.
 
 '''N_LEGENDRE_MEASUREMENT'''<br/>
@@ -87,10 +87,17 @@ Once the simulation is done,
 G(\tau) and G(\omega) are evaluated from the coefficients of the Legendre polynomials.
 If you take N_LEGENDRE_MEASUREMENT too large, G(\tau) may become so noisy.
 
+=== Control parameters of Monte Carlo sampling ===
+'''THERMALIZATION'''<br/>
+The number of Monte Carlo steps for thermalization
 
-=== Parameters for additional physical quantities ===
+'''SWEEPS'''<br/>
+The number of total Monte Carlo steps.
+
+=== Parameters for measuring additional physical quantities ===
 '''N_TAU_TWO_TIME_CORRELATION_FUNCTIONS'''<br/>
-Specifies the number of imaginary-time points on the interval [0,beta/2] for measuring two-time two-particle correlation functions <c^\dagger_i(tau) c_j(tau) c^\dagger_k(0)c_l(0)>.
+Specifies the number of imaginary-time points on the interval [0,beta/2] for measuring two-time two-particle correlation functions
+  <c^\dagger_i(tau) c_j(tau) c^\dagger_k(0)c_l(0)>.
 For instance, the imaginary-time points will be 0, beta/4, beta/2 for N_TAU_TWO_TIME_CORRELATION_FUNCTIONS=3.
 See also "TWO_TIME_CORRELATION_FUNCTIONS"
 
