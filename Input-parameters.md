@@ -9,14 +9,14 @@
 The time (in seconds)
 which the program should run before exiting.
 
-## ALGORITHM<br>
+### ALGORITHM<br>
 The algorithm used for
-evaluating the trace for the local Hilbert space. The default is
+evaluating the trace for the local Hilbert space. The default value is
 "complex-matrix", which is the complex-number version of the matrix
 algorithm. If all of the hopping matrix, the Coulomb tensor, the
-hybridization function are real, you can using "real-matrix", which is
-the real-number version of the matrix algorithm. This implementation
-assumes real numbers in internal floating-point operations, but the
+hybridization function are real, you can use "real-matrix", which is
+the real-number version of the matrix algorithm. In this implementation,
+we assume real numbers for internal floating-point operations, but the
 formats of input and output files are the same as those of the complex
 version.
 
@@ -42,12 +42,11 @@ Text file containing F\_{ij}(\tau). The file
 must have N\_TAU+1 lines. Each line has five columns.
 The index j runs first. The imaginary-time index runs last. The imaginary part of
 F(\tau) should be zero when using the real-number solver.<br>
-    *1st column: the index of imaginary-time points (from 0 to N\_TAU in increasing order),<br>
-    2nd column: the flavor index i,<br>
-    3rd column: the flavor index j,<br>
-    4th column: real part of F,<br>
-    5th column: imaginary part of F.<br>*
-
+> 1st column: the index of imaginary-time points (from 0 to N\_TAU in increasing order),<br>
+> 2nd column: the flavor index i,<br>
+> 3rd column: the flavor index j,<br>
+> 4th column: real part of F,<br>
+> 5th column: imaginary part of F.<br>
 
 ### HOPPING\_MATRIX\_INPUT\_FILE
 Text file containing the hopping
@@ -84,22 +83,22 @@ U=4 may be defined as
 > 1<br>
 > 0   0 1 1 0   4.0 0.0
  
-Alternatively, one can define as
+An alternative definition will be the following.
 > 2<br>
 > 0   0 1 1 0   2.0 0.0<br>
 > 1   1 0 0 1   2.0 0.0
 
 
-# <a name="control_params">Control parameters for Monte Carlo</a>
-## THERMALIZATION<br>
+## <a name="control_params">Control parameters for Monte Carlo</a>
+### THERMALIZATION<br>
 The number of Monte Carlo steps for thermalization
 
-## SWEEPS<br>
+### SWEEPS<br>
 The number of total Monte Carlo steps.
 
-# <a name="meas_params">Parameters for measurements</a>
+## <a name="meas_params">Parameters for measurements</a>
 
-## N\_LEGENDRE\_MEASUREMENT<br>
+### N\_LEGENDRE\_MEASUREMENT<br>
 The number of Legendre polynomials
 for measuring the single-particle Green's function. The default value is
 100, which is a reasonable value for most of practical calculations.
@@ -109,7 +108,7 @@ G(\omega) are evaluated from the coefficients of the Legendre
 polynomials. If you take a too large value for N\_LEGENDRE\_MEASUREMENT,
 G(\tau) may become so noisy.
 
-## N\_TAU\_TWO\_TIME\_CORRELATION\_FUNCTIONS<br>
+### N\_TAU\_TWO\_TIME\_CORRELATION\_FUNCTIONS<br>
 Specifies the number of imaginary-time points on the interval [0,beta/2] for measuring
 two-time two-particle correlation functions
 > \<c^\dagger\_i(tau) c\_j(tau) c^\dagger\_k(0)c\_l(0)>.
@@ -119,7 +118,7 @@ imaginary-time points will be 0, beta/4, beta/2 for
 N\_TAU\_TWO\_TIME\_CORRELATION\_FUNCTIONS=3. See also
 "TWO\_TIME\_CORRELATION\_FUNCTIONS"
 
-## TWO\_TIME\_CORRELATION\_FUNCTIONS<br>
+### TWO\_TIME\_CORRELATION\_FUNCTIONS<br>
 Specify which two-time
 two-particle correlation functions are measured.
 The first line is the number of correlation functions.
@@ -130,4 +129,4 @@ From the second line, each line must contain five columns.
 > 4th column: the flavor index k,<br>
 > 5th column: the flavor index l
 
-# <a name="expert_params">Parameters for experts</a>
+## <a name="expert_params">Parameters for experts</a>
