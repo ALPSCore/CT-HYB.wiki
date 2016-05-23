@@ -1,5 +1,3 @@
-# CT-HYB manual
-
 === Mandatory parameters ===
 '''timelimit'''<br/>
 The time (in seconds) which the program should run before exiting.
