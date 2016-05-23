@@ -7,5 +7,5 @@ This is a C++ implementation of the hybridization-expansion algorithm.
 * High computational efficiency: MPI parallelization and better scaling at low temperature
 
 ## Contents
-* [[Manual]]
+* [[Input parameters]]
 * [[Tutorial]]
