@@ -1,5 +1,5 @@
 # Table of Contents
-- [Basis parameters](#mandatory_params)
+- [Basic parameters](#basic_params)
 - [Control parameters for Monte Carlo](#control_params)
 - [Parameters for measurements](#meas_params)
 - [Parameters for experts](#expert_params)
