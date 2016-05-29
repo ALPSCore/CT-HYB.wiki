@@ -106,7 +106,7 @@ the i-th element specifies to which flavor the flavor i is relabeled to.
 Let us consider a three-orbital Hubbard-type impurity model.
 > Example 1: SWAP_VECTOR="1 0 2 3 4 5"
 
-This is a definition of a spin-flip update for orbital 0.
+This defines a spin-flip update for orbital 0.
 
 > Example 2: SWAP_VECTOR="4 5 0 1 2 3"
 
