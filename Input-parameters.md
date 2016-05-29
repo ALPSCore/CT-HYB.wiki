@@ -96,6 +96,34 @@ The number of Monte Carlo steps for thermalization
 ### SWEEPS<br>
 The number of total Monte Carlo steps.
 
+### SWAP_VECTOR
+Definition of global updates in which the flavors of creation and annihilation operators are exchanged.
+This parameter is a string consisting of integers separated by spaces.
+The number of elements must be divisible by the number of flavors (FLAVORS).
+Each group consists of FLAVORS integers:
+the i-th element specifies to which flavor the flavor i is relabeled to.
+
+Let us consider a three-orbital Hubbard-type impurity model.
+> Example 1: SWAP_VECTOR="1 0 2 3 4 5"
+
+This is a definition of a spin-flip update for orbital 0.
+
+> Example 2: SWAP_VECTOR="4 5 0 1 2 3"
+
+This relabels orbital 0, 1, 2 by 2, 0, 1, respectively.
+
+> Example 3: SWAP_VECTOR="1 0 2 3 4 5  4 5 0 1 2 3"
+
+This defines the above two updates.
+
+A global spin flip, which flips all the spins,
+is always defined irrespectively of the value of SWAP_VECTOR.
+All reverse processes are automatically generated to keep the balance condition of the Monte Carlo dynamics.
+For Example 2, the code will perform three updates:
+- the global spin flip
+- orbital 0->2, orbital 1->0, orbital 2->1
+- orbital 0->1, orbital 1->2, orbital 2->0
+
 ## <a name="meas_params">Parameters for measurements</a>
 
 ### N\_LEGENDRE\_MEASUREMENT<br>
