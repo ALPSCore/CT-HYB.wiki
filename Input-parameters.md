@@ -122,7 +122,7 @@ All reverse processes are automatically generated to keep the balance condition 
 For Example 2, the code will perform three updates:
 - the global spin flip
 - orbital 0->2, orbital 1->0, orbital 2->1
-- orbital 0->1, orbital 1->2, orbital 2->0
+- orbital 0->1, orbital 1->2, orbital 2->0 (reverse process)
 
 ## <a name="meas_params">Parameters for measurements</a>
 
