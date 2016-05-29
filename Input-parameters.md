@@ -98,7 +98,7 @@ The number of total Monte Carlo steps.
 
 ### SWAP_VECTOR
 Definition of global updates in which the flavors of creation and annihilation operators are exchanged.
-This parameter is a string consisting of integers separated by spaces.
+The value is a string consisting of integers separated by spaces.
 The number of elements must be divisible by the number of flavors (FLAVORS).
 Each group consists of FLAVORS integers:
 the i-th element specifies to which flavor the flavor i is relabeled to.
