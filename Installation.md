@@ -45,7 +45,7 @@ $ cmake\
 $     -DALPSCore_DIR=/path/to/ALPSCore \
 $     -DCMAKE_INSTALL_PREFIX=/path/to/install/dir \
 $     -DCMAKE_CXX_COMPILER=/path/to/C++/compiler \
-$     -DBOOST_ROOT=/opt/boost_1_59_0 \
+$     -DBOOST_ROOT=/path/to/boost/install/dir \
 $    ../CT-HYB
 $ make
 $ make test
