@@ -1,15 +1,15 @@
 # Table of Contents
 - [Requirements](#requirements)
-- [From package managers](#package)
-- [Manual source installation](#manual)
-- [Possible troubles](#troubles)
+- [From package managers](#from-package-managers)
+- [Manual source installation](#manual-source-installation)
+- [Possible troubles](#possible-troubles)
 
 ## Requirements
 ### ALPSCore
 ALPSCore needs to be properly installed, see [ALPSCore library](https://github.com/ALPSCore/ALPSCore).
 
 ### Boost (>= 1.54.0)
-Some compiled libraries (timer, chrono, system) are required in addition to header-file-only libraries.
+Only header-file libraries are needed. The dependencies will be taken care of by ALPSCore.
 
 ### Eigen3
 For our linear algebra routines we use Eigen3.
@@ -32,10 +32,9 @@ $ git clone https://github.com/ALPSCore/CT-HYB.git
 * From release tarball:
    1. Download a release tarball from [https://github.com/ALPSCore/CT-HYB/releases](https://github.com/ALPSCore/CT-HYB/releases)
 
-   1. Rename the downloaded tarball to CT-HYB.tar.gz (or CT-HYB.zip, if you chose the zip version), unpack it and change into the created directory: 
+   1. Rename the downloaded tarball to CT-HYB.tar.gz (or CT-HYB.zip, if you chose the zip version) and unpack it: 
 
             $ tar -xzf CT-HYB.tar.gz
-            $ cd CT-HYB/
 
 Then, make a (separated) build directly, and provide something like:
 ```
@@ -45,13 +44,13 @@ $ cmake\
 $     -DALPSCore_DIR=/path/to/ALPSCore \
 $     -DCMAKE_INSTALL_PREFIX=/path/to/install/dir \
 $     -DCMAKE_CXX_COMPILER=/path/to/C++/compiler \
-$     -DBOOST_ROOT=/path/to/boost/install/dir \
 $    ../CT-HYB
 $ make
 $ make test
 $ make install
 ```
 If you want to enable parallelization, please use a MPI C++ compiler.
+Note that if you enable MPI for the CT-HYB package, MPI must be enabled also in the installation of ALPSCore.
 
 ## Possible troubles
 * CMake picks up a wrong Boost library.<br>
