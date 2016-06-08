@@ -1,6 +1,11 @@
 # Table of Contents
-- [Manual source installation](#commands)
-- [Troubles](#troubles)
+- [From package managers](#package)
+- [Manual source installation](#manual)
+- [Possible troubles](#troubles)
+
+## From package managers
+* Mac OS X<br>
+To be written
 
 ## Manual source installation
 The solver depends on ALPSCore libraries and some Boost libraries (timer, chrono, system).
@@ -9,13 +14,20 @@ Note that the Boost timer, chrono, system libraries are not header-file-only lib
 
 The CT-HYB package can be obtained by following methods:
 * Clone Git repository at Github
-* From release tarball:
-   1. Download a release tarball from
-
-
-To install provide something like:
 ```
 $ git clone https://github.com/ALPSCore/CT-HYB.git
+```
+
+* From release tarball:
+   1. Download a release tarball from [https://github.com/ALPSCore/CT-HYB/releases](https://github.com/ALPSCore/CT-HYB/releases)
+
+   1. Rename the downloaded tarball to CT-HYB.tar.gz (or CT-HYB.zip, if you chose the zip version), unpack it and change into the created directory: 
+
+            $ tar -xzf CT-HYB.tar.gz
+            $ cd CT-HYB/
+
+Then, make a (separated) build directly, and provide something like:
+```
 $ mkdir build
 $ cd build
 $ cmake\
@@ -30,7 +42,7 @@ $ make install
 ```
 If you want to enable parallelization, please use a MPI C++ compiler.
 
-## Troubles
+## Possible troubles
 * CMake picks up a wrong Boost library.<br>
 If your build generation seems to pick up the wrong Boost library, the following may help:
 ```
