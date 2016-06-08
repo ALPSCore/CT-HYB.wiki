@@ -1,7 +1,18 @@
 # Table of Contents
+- [Requirements](#requirements)
 - [From package managers](#package)
 - [Manual source installation](#manual)
 - [Possible troubles](#troubles)
+
+## Requirements
+### ALPSCore
+ALPSCore needs to be properly installed, see [ALPSCore library](https://github.com/ALPSCore/ALPSCore).
+
+### Boost (>= 1.54.0)
+Some compiled libraries (timer, chrono, system) are required in addition to header-file-only libraries.
+
+### Eigen3
+For our linear algebra routines we use Eigen3.
 
 ## From package managers
 * Mac OS X<br>
