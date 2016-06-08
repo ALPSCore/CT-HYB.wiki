@@ -2,7 +2,7 @@
 - [Requirements](#requirements)
 - [From package managers](#from-package-managers)
 - [Manual source installation](#manual-source-installation)
-- [Possible troubles](#possible-troubles)
+- [Trouble shooting](#trouble-shooting)
 
 ## Requirements
 ### ALPSCore
@@ -52,13 +52,7 @@ $ make install
 If you want to enable parallelization, please use a MPI C++ compiler.
 Note that if you enable MPI for the CT-HYB package, MPI must be enabled also in the installation of ALPSCore.
 
-## Possible troubles
-* CMake picks up a wrong Boost library.<br>
-If your build generation seems to pick up the wrong Boost library, the following may help:
-```
-cmake ..  -DBOOST_NO_SYSTEM_PATHS=ON -DBoost_NO_BOOST_CMAKE=ON
-```
-
+## Trouble shooting
 * Some libraries are not found at runtime.<br>
 When you install the executalbe to your installation path by "make install", CMake removes the paths of dynamic libraries from the binary.
 When you launch "/path/to/install/dir/hybmat", some dynamic libraries which were visible in the build may not be found.
