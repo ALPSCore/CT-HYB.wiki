@@ -11,8 +11,8 @@ The matrix representation of the spin-orbit coupling is taken from Eq. (7) of Eu
 We take U=1 and J=0.25 (U'=U-2J) for the Slater-Kanamori interaction.
 The inverse temperature is 20.
 
-Python scripts for generating input files and analyzing the result are available [here](./tutorial1/tutorial1.zip).
-Unpack the archive and provide something like the following:
+Python scripts for generating input files and analyzing the result are available [here](https://github.com/ALPSCore/CT-HYB/tree/master/tutorials/tutorial1).
+Checkout the files and provide something like the following:
 ```
 $python gen_Uijkl.py                       #generate Coulomb matrix
 $python gen_hyb.py                         #generate hybridization function
