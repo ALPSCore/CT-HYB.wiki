@@ -12,7 +12,7 @@ ALPSCore needs to be properly installed, see [ALPSCore library](https://github.c
 Only header-file libraries are needed. The dependencies will be taken care of by ALPSCore.
 
 ### Eigen3
-For our linear algebra routines we use Eigen3.
+Head-file libraries for linear algebra.
 
 ## From package managers
 * Mac OS X<br>
