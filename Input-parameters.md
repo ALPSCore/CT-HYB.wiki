@@ -152,6 +152,9 @@ density-density correlation functions
 For instance, the
 imaginary-time points will be 0, beta/4, beta/2 for nn_cor=3.
 
+#### n_def<br>
+The number of correlation functions to be computed.
+
 #### def<br>
 Specify which elements of density-density correlation functions are measured.
 The first line is the number of correlation functions.
