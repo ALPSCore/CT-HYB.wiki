@@ -10,3 +10,4 @@ This is a C++ implementation of the hybridization-expansion algorithm.
 * [[Installation]]
 * [[Input parameters]]
 * [[Tutorials]]
+* [[Output data format]]
