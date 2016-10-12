@@ -2,6 +2,7 @@
 - [Requirements](#requirements)
 - [From package managers](#from-package-managers)
 - [Manual source installation](#manual-source-installation)
+- [Advanced options](#advanced-options)
 - [Trouble shooting](#trouble-shooting)
 
 ## Requirements
@@ -52,6 +53,17 @@ $ make install
 If you want to enable parallelization, please use a MPI C++ compiler.
 Note that if you enable MPI for the CT-HYB package, MPI must be enabled also in the installation of ALPSCore.
 If cmake does not find boost, please tell cmake the installation directory of boost by using the option "-DBOOST_ROOT=***".
+
+## Advanced options
+We describe advanced options in installation.
+* Enable support for quadruple precision floating point numbers<br>
+When you solve an impurity model at very low temperature, it may be better to activate this option to avoid underflow and overflow in the evaluation of the local trace.
+When this option is on, the value of the trace is stored as a quadruple precision floating point number,
+while matrix manipulations are still performed using double precision floating point numbers.
+This makes the execution bit slower.
+```
+$cmake -DUSE_QUAD_PRECISION=ON  ...
+```
 
 ## Trouble shooting
 * Some libraries are not found at runtime.<br>
