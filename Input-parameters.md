@@ -4,7 +4,7 @@
 - [Control parameters for Monte Carlo](#control_params)
 - [Measurement of single-particle Green's function](#G1)
 - [Measurement of density-density correlation](#nncor)
-- [Single-particle basis transformation](#rotmat)
+- [Single-particle basis transformation](#basis_transformation)
 
 ## <a name="basic_params">Basic parameters</a>
 ### timelimit
@@ -95,6 +95,18 @@ An alternative definition will be the following.
 > 0   0 1 1 0   4.0 0.0<br>
 > 1   1 0 0 1   4.0 0.0
 
+### basis_input_file
+The name of a text file containing the transformation matrix for the single-particle basis.
+The default value is a unit matrix.
+Each line of the text file should be as follows.
+> i   j    Re   Im
+
+Re and Im are the real and imaginary parts of U_ij.
+The index j runs first.
+The total number of lines is N^2 where N is the number of flavors.
+
+Caution: the results of the measurements are transformed back to the original basis except for the density-density correlation function. This quantity is always measured in the transformed basis.
+
 ## <a name="control_params">Control parameters for Monte Carlo</a>
 ### [update]
 #### swap_vector
@@ -163,4 +175,3 @@ From the second line, each line must contain three columns.
 > 1st column: the index of correlation functions (from 0 in increasing order),<br>
 > 2nd column: the flavor index i,<br>
 > 3rd column: the flavor index j
-
