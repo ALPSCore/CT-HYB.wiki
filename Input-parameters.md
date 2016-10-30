@@ -4,6 +4,7 @@
 - [Control parameters for Monte Carlo](#control_params)
 - [Measurement of single-particle Green's function](#G1)
 - [Measurement of density-density correlation](#nncor)
+- [Single-particle basis transformation](#rotmat)
 
 ## <a name="basic_params">Basic parameters</a>
 ### timelimit
@@ -162,3 +163,4 @@ From the second line, each line must contain three columns.
 > 1st column: the index of correlation functions (from 0 in increasing order),<br>
 > 2nd column: the flavor index i,<br>
 > 3rd column: the flavor index j
+
