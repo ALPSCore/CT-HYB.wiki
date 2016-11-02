@@ -51,7 +51,8 @@ $ make test
 $ make install
 ```
 If you want to enable parallelization, please use a MPI C++ compiler.
-Note that if you enable MPI for the CT-HYB package, MPI must be enabled also in the installation of ALPSCore.
+This may be done by setting the path of your MPI wrapper compiler (such as mpic++) to CMAKE_CXX_COMPILER.
+Note that, in such cases, MPI must be enabled also in the installation of ALPSCore.
 If cmake does not find boost, please tell cmake the installation directory of boost by using the option "-DBOOST_ROOT=***".
 
 ## Advanced options
