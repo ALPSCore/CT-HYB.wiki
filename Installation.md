@@ -15,6 +15,9 @@ Only header-file libraries are needed. The dependencies will be taken care of by
 ### Eigen3
 Head-file libraries for linear algebra.
 
+### MPI
+MPI environment is required.
+
 ## From package managers
 * Mac OS X<br>
 To be written
@@ -50,7 +53,7 @@ $ make
 $ make test
 $ make install
 ```
-If you want to enable parallelization, please use a MPI C++ compiler.
+You must use a MPI C++ compiler.
 This may be done by setting the path of your MPI wrapper compiler (such as mpic++) to CMAKE_CXX_COMPILER.
 Note that, in such cases, MPI must be enabled also in the installation of ALPSCore.
 If cmake does not find boost, please tell cmake the installation directory of boost by using the option "-DBOOST_ROOT=***".
