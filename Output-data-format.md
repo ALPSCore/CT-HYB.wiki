@@ -34,5 +34,8 @@ The indices are (i, j, k, l, il, il2, m), where i, j, k, l are flavors and il an
 m is the index of (non-negative) bosonic frequencies.
 
 ## <a name="TWOTIMEGF2">Two-time two-particle Green's function</a>
-### Path
-/TWO_TIME_G2_LEGENDRE
+Path: /TWO_TIME_G2_LEGENDRE<br>
+The indices are (a, b, c, d, il, real[0] or imaginary part[1]).
+Here, a, b, c, d are flavor index and il is the index of Legendre polynomials.
+The definition of the correlation function is given in Eq. (27) of our paper.
+The convention of the Legendre basis transformation is the same as for the single-particle Green's function.
