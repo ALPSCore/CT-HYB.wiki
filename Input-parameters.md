@@ -4,7 +4,6 @@
 - [Control parameters for Monte Carlo](#control_params)
 - [Measurement of single-particle Green's function](#G1)
 - [Measurement of density-density correlation](#nncor)
-- [Single-particle basis transformation](#basis_transformation)
 
 ## <a name="basic_params">Basic parameters</a>
 ### timelimit
@@ -95,7 +94,7 @@ An alternative definition will be the following.
 > 0   0 1 1 0   4.0 0.0<br>
 > 1   1 0 0 1   4.0 0.0
 
-### basis_input_file
+#### basis_input_file
 The name of a text file containing the transformation matrix for the single-particle basis.
 The default value is a unit matrix.
 Each line of the text file should be as follows.
