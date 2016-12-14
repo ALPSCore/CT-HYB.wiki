@@ -6,6 +6,8 @@ This is a C++ implementation of the hybridization-expansion algorithm.
 * Complex local Hamiltonian matrix and hybridization function, e.g. spin-orbit interaction
 * High computational efficiency: MPI parallelization and better scaling at low temperature
 
+We are also developing [a Python interface](https://github.com/shinaoka/triqs_interface) for TRIQS applications such as DFTTool.
+
 ## Contents
 * [[Installation]]
 * [[Input parameters]]
