@@ -50,6 +50,7 @@ $ cmake\
 $     -DALPSCore_DIR=/path/to/ALPSCore \
 $     -DCMAKE_INSTALL_PREFIX=/path/to/install/dir \
 $     -DCMAKE_CXX_COMPILER=/path/to/C++/compiler \
+$     -DEIGEN3_INCLUDE_DIR=/path/to//dir/of/Eigen \
 $    ../CT-HYB
 $ make
 $ make test
@@ -59,6 +60,9 @@ You must use a MPI C++ compiler.
 This may be done by setting the path of your MPI wrapper compiler (such as mpic++) to CMAKE_CXX_COMPILER.
 Note that, in such cases, MPI must be enabled also in the installation of ALPSCore.
 If cmake does not find boost, please tell cmake the installation directory of boost by using the option "-DBOOST_ROOT=***".
+If cmake does not find Eigen3, please set use the option "-DEIGEN3_INCLUDE_DIR".
+For instance, if the Core file of your Eigen3 is located at "/opt/local/include/eigen3/Eigen/Core",
+please use "-DEIGEN3_INCLUDE_DIR=/opt/local/include/eigen3".
 
 ## Advanced options
 We describe advanced options in installation.
