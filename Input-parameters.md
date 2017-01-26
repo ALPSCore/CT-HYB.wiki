@@ -3,6 +3,7 @@
 - [Model definition](#model)
 - [Control parameters for Monte Carlo](#control_params)
 - [Measurement of single-particle Green's function](#G1)
+- [Measurement of two-particle Green's function](#G2)
 - [Measurement of density-density correlation](#nncor)
 
 ## <a name="basic_params">Basic parameters</a>
@@ -153,6 +154,23 @@ G(\tau) is computed on a uniform mesh of measurement.G1.\_tau + 1 points.
 #### n\_matsubara<br>
 G(i \omega_n) is computed on a uniform mesh of measurement.G1.n_matsubara frequencies.
 
+## <a name="G2">Measurement of two-particle Green's function</a>
+We measure the two-particle Green's function in terms of the mixed representation of Legendre polynomials and bosonic Matsubara frequencies proposed by L. Boehnke et at. (2011).
+For the definition, please refer to Eqs.~(25) and (D.1) in our [CPC paper](http://www.sciencedirect.com/science/article/pii/S0010465517300036).
+
+###[measurement.G2]
+#### on<br>
+Set this to 1 to activate the measurement.
+
+#### n\_legendre<br>
+The number of Legendre polynomials.
+
+#### n\_bosonic\_freq<br>
+The number of positive bosonic Matsubara frequencies.
+
+#### max\_matrix\_size<br>
+In our implementation, we reduce the size of the inverse matrix before the measurement (Refer to Appendix D of our CPC paper).
+This parameter sets the maximum linear dimension of the matrix.
 
 ## <a name="nncor">Measurement of density-density correlation</a>
 ###[measurement.nn_corr]
