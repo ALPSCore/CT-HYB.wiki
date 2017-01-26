@@ -186,8 +186,8 @@ imaginary-time points will be 0, beta/4, beta/2 for nn_cor=3.
 The number of correlation functions to be computed.
 
 #### def<br>
-Specify which elements of density-density correlation functions are measured.
-The first line is the number of correlation functions.
+The name of a text file containing the definition of density-density correlation functions to be measured.
+The first line of the text file should be the number of correlation functions.
 From the second line, each line must contain three columns.
 > 1st column: the index of correlation functions (from 0 in increasing order),<br>
 > 2nd column: the flavor index i,<br>
