@@ -7,7 +7,13 @@ In the first block of the output messages, we can see the lowest and highest eig
 Our code takes the advantage of additional symmetries if available.
 
 You can set a cutoff energy (measured from the lowest eigenvalue) through the two control parameters, "model.outer_cutoff_energy", "model.inner_outer_cutoff_energy", respectively.
-First, high energy states above "model.outer_cutoff_energy"
+In this example, we used "model.inner_outer_cutoff_energy = 10" and "model.outer_cutoff_energy = 0.1".
+First, high energy states above "model.outer_cutoff_energy" are eliminated.
+The result is shown in the second block.
+Only four sectors have non-zero active eigenstates.
+
+Then, we apply "model.outer_cutoff_energy".
+As shown in the third block, you can see that only one symmetry sector is taken into account in the calculations.
 
 ```
 dim of Hilbert space 64
@@ -29,11 +35,8 @@ Sector 6 : dim = 1, min energy = 0, max energy = 0
 Sector 0 : dim = 1, min energy = -25.8801, max energy = -25.8801
 Sector 1 : dim = 6, min energy = -23.9361, max energy = -23.2863
 Sector 2 : dim = 15, min energy = -21.1593, max energy = -19.6872
-Sector 3 : dim = 20, min energy = -17.1634, max energy = -15.8047
-Sector 4 : dim = 15, min energy = -12.2906, max energy = -10.9523
-Sector 5 : dim = 6, min energy = -6.59378, max energy = -5.94392
-Sector 6 : dim = 1, min energy = 0, max energy = 0
- Max eigen energy = 0
+Sector 3 : dim = 18, min energy = -17.1634, max energy = -16.0201
+ Max eigen energy = -16.0201
  Min eigen energy  = -25.8801
 Reference energy -25.8801
 ```
