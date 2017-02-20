@@ -13,4 +13,5 @@ We are also developing [a Python interface](https://github.com/shinaoka/triqs_in
 * [[Input parameters]]
 * [[Tutorials]]
 * [[Output data format]]
+* [[How to use]]
 * [[Known issues]]
