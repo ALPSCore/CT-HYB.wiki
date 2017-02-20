@@ -108,6 +108,12 @@ The total number of lines is N^2 where N is the number of flavors.
 
 Caution: the results of the measurements are transformed back to the original basis except for the density-density correlation function. This quantity is always measured in the transformed basis.
 
+#### outer_cutoff_energy
+Cutoff energy of "outer cutoff" (see the paper for details). The cutoff energy is measured from the lowest eigenvalue.
+
+#### inner_outer_cutoff_energy
+Cutoff energy for "inner outer cutoff" (see the paper for details). The cutoff energy is measured from the lowest eigenvalue.
+
 ## <a name="control_params">Control parameters for Monte Carlo</a>
 ### [update]
 #### swap_vector
