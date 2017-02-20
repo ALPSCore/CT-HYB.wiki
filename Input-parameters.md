@@ -6,6 +6,7 @@
 - [Measurement of two-particle Green's function](#G2)
 - [Measurement of density-density correlation](#nncor)
 
+To show all available control parameters, just type "hybmat --help".
 ## <a name="basic_params">Basic parameters</a>
 ### timelimit
 The time (in units of seconds)
