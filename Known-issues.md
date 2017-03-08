@@ -1,12 +1,12 @@
 # Known issues
 * Thermalization time of worm code<br>
-As described in the paper, we estimate the relative volumes of the worm spaces iteratively using the Wang-Landau algorithm.
+As described in the paper, in the thermalization process, we estimate the relative volumes of the worm spaces iteratively using the Wang-Landau algorithm.
 The estimates may converge slowly, depending on the details of the impurity model.
 Once we fail to obtain the converged results, we will some weird behavior. For example, we may see some error message like "Configuration space for **** was not visited" or "No observable found with the name: ***".
 There are three possible solutions: <br>
 (1) Run the code longer so that the estimates converge well.<br>
 (2) Run the code with multiple CPU cores so that the estimates are averaged over multiple processes at the end of the thermalization process.<br>
-(3) Turn off the measurement of unnecessary observations to improve the speed.
+(3) Turn off the measurement of unnecessary observables to improve the speed.
 They will help.
 
 * Instability of worm measurement of equal-time single-particle Green's function<br>
