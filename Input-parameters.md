@@ -175,9 +175,10 @@ The number of Legendre polynomials.
 #### n\_bosonic\_freq<br>
 The number of positive bosonic Matsubara frequencies.
 
-#### max\_matrix\_size<br>
+#### max\_matrix\_size (default value=5)<br>
 In our implementation, we reduce the size of the inverse matrix before the measurement (Refer to Appendix D of our CPC paper).
 This parameter sets the maximum linear dimension of the matrix.
+You should not change this parameter unless you know what exactly this parameter means.
 
 ## <a name="nncor">Measurement of density-density correlation</a>
 ###[measurement.nn_corr]
