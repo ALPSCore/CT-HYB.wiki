@@ -1,4 +1,12 @@
 # How to use
+## What are "flavor", "site", "spin"?
+Flavor is the composite index of site and spin.
+We assume that sites and spins are ordered as (site0, up), (site0, down), (site1, up), (site1, down), ....
+Let us think about a two-orbital Hubbard-type impurity model.
+You can use either "model.sites=2, model.spins=2" or "model.sites=4, model.spins=1".
+The difference is only one thing.
+If you use the former setting, the solver automatically attempts global spin flips to reduce autocorrelation time.
+
 ## Eliminating high-energy states
 As described in the paper, we offer two options of eliminating high-energy states which do not contribute to low-temperature physics: "inner-outer-state cutoff" and "outer-state cutoff". 
 Here, we discuss how to use this funcitonality. The following is typical output message of the impurity solver (for a three-orbital impurity model with spin-orbit coupling).
