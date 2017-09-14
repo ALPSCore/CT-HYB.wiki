@@ -5,6 +5,7 @@
 - [Measurement of single-particle Green's function](#G1)
 - [Measurement of two-particle Green's function](#G2)
 - [Measurement of density-density correlation](#nncor)
+- [Measurement of equal-time Green's function](#equal_time_G1)
 
 To show all available control parameters, just type "hybmat --help".
 ## <a name="basic_params">Basic parameters</a>
@@ -200,3 +201,10 @@ From the second line, each line must contain three columns.
 > 1st column: the index of correlation functions (from 0 in increasing order),<br>
 > 2nd column: the flavor index i,<br>
 > 3rd column: the flavor index j
+
+
+## <a name="equal_time_G1">Measurement of equal-time Green's function</a>
+###[measurement.equal_time_G1]
+#### on<br>
+Set this to 1 to activate the measurement. All diagonal- and off-diagonal components will be measured by worm sampling.
+> \<c^\dagger\_i c\_j>.
