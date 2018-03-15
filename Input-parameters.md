@@ -146,7 +146,7 @@ For Example 2, the code will perform three updates:
 - orbital 0->1, orbital 1->2, orbital 2->0 (reverse process)
 
 ## <a name="G1">Measurement of single-particle Green's function</a>
-###[measurement.G1]
+### [measurement.G1]
 #### n\_legendre<br>
 The number of Legendre polynomials
 for measuring the single-particle Green's function. The default value is
@@ -166,7 +166,7 @@ G(i \omega_n) is computed on a uniform mesh of measurement.G1.n_matsubara freque
 We measure the two-particle Green's function in terms of the mixed representation of Legendre polynomials and bosonic Matsubara frequencies proposed by L. Boehnke et at. (2011).
 For the definition, please refer to Eqs.~(25) and (D.1) in our [CPC paper](http://www.sciencedirect.com/science/article/pii/S0010465517300036).
 
-###[measurement.G2]
+### [measurement.G2]
 #### on<br>
 Set this to 1 to activate the measurement.
 
