@@ -11,5 +11,6 @@ Computer Physics Communications 215, 128–136 (2017).
 The acknowledgments may look like:
 
 ```
-Part of the calculations were run on ****** with codes based on the ALPSCore libraries and ALPSCore/CT-HYB.
+Part of the calculations were run on ****** with codes
+based on the ALPSCore libraries and ALPSCore/CT-HYB.
 ```
