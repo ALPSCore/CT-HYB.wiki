@@ -6,14 +6,14 @@
 - [Trouble shooting](#trouble-shooting)
 
 ## Requirements
-### ALPSCore
+### ALPSCore (>= 2.1)
 ALPSCore needs to be properly installed, see [ALPSCore library](https://github.com/ALPSCore/ALPSCore).
 
 ### Boost (>= 1.54.0)
 Only header-file libraries are needed. The dependencies will be taken care of by ALPSCore.
 
 ### Eigen3
-Head-file libraries for linear algebra.
+Header-file libraries for linear algebra.
 
 ### MPI
 MPI environment is required.
@@ -23,9 +23,9 @@ MPI environment is required.
 To be written
 
 ## Manual source installation
-The solver depends on ALPSCore libraries and some Boost libraries (timer, chrono, system).
+The solver depends on ALPSCore libraries and some Boost header-file only libraries.
 These libraries must be preinstalled.
-Note that the Boost timer, chrono, system libraries are not header-file-only libraries and must be compiled.
+The latest version of CT-HYB does NOT depend on any Boost binary libraries.
 If you want to install the TRIQS-compatible Python interface, please follow the procedure described [in another website](https://github.com/shinaoka/triqs_interface).
 
 
@@ -63,6 +63,13 @@ If cmake does not find boost, please tell cmake the installation directory of bo
 If cmake does not find Eigen3, please set use the option "-DEIGEN3_INCLUDE_DIR".
 For instance, if the Core file of your Eigen3 is located at "/opt/local/include/eigen3/Eigen/Core",
 please use "-DEIGEN3_INCLUDE_DIR=/opt/local/include/eigen3".
+
+Please make sure that ALPSCore/CT-HYB is going to be built with the same C++ standard
+as that used for building the ALPSCore libraries.
+ALPSCore/CT-HYB is designed to be compatible with C++03 but is compatible with C++11 and C++14.
+If you want to use a standard different from the default of your compiler,
+you may be able compiler flags by passing something like "-DCMAKE_CXX_STANDARD=11" to cmake.
+
 
 ## Advanced options
 We describe advanced options in installation.
