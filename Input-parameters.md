@@ -16,6 +16,14 @@ which the program should run before exiting.
 ### thermalization_time<br>
 Thermalization time (in units of second). The default value is 25 % of timelimit (a very conservative choice).
 
+### SEED
+SEED is used as a seed for initializing a pseudorandom number generator on rank 0.
+With multi processes, SEED + k is used as a seed for initializing a pseudorandom number generator on rank k.
+You may want to run the CT-HYB solver multiple times with different values of SEED
+to estimate the error bars of some observable.
+In such cases, you should keep the above implementation detail to avoid using duplication of seeds.
+For instance, you may specify numbers which differ by large numbers than the number of processes to SEED.
+
 ### algorithm<br>
 The algorithm used for
 evaluating the trace for the local Hilbert space. The default value is
